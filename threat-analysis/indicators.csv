@@ -1,0 +1,11 @@
+indicator,type,status,evidence,analyst_note
+WannaCry.exe,filename,observed_in_original_console,E04;E06,Name only; not a verified sample hash
+Wana Decrypt0r 2.0,window_title,observed,E02,Investigate alongside endpoint evidence
+.wnry,filename_suffix,observed,E03,Artifact suffix not proof of encryption
+00000000.eky,filename,observed,E03,Artifact role unverified
+00000000.pky,filename,observed,E03,Artifact role unverified
+00000000.res,filename,observed,E03,Artifact role unverified
+Ransom notification,visual,observed,E02,Do not follow payment instructions
+Desktop wallpaper changed,behavior,observed,E01,Correlate with file changes
+TCP 445 exposed,network_risk,observed,E19,Risk context not IOC
+Unusual SMB fan-out,behavior,proposed,none,Requires network telemetry
