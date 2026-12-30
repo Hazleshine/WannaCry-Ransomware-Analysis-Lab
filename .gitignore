@@ -1,0 +1,25 @@
+# Keep executable samples, archives and sensitive originals out of this public case study
+*.exe
+*.dll
+*.bin
+*.msi
+*.ps1
+*.bat
+*.vdi
+*.vmdk
+*.ova
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.rar
+*.env
+*.key
+*.pem
+originals/
+private/
+samples/
+raw/
+__pycache__/
+.DS_Store
+Thumbs.db
